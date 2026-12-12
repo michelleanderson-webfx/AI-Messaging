@@ -1,0 +1,4 @@
+# Data backups hold real client-messaging content and staff emails.
+# Keep them out of a public repo; they live in the shared project files / Drive.
+data-backup/*
+!data-backup/README.md
