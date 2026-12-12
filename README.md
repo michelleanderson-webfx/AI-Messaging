@@ -18,6 +18,7 @@ Created by `setup()`, ids stored in Script Properties (`DATA_ID`, `SUGGEST_ID`):
 ## Change log
 | Date | Change |
 |---|---|
+| 2026-12-12 | TEST copy only: pink page background so it is easy to tell from live. Not in `src/`; do not copy to live. See "TEST copy" below. |
 | 2026-12-12 | First save of the live app into GitHub. Code copied as of the script's last edit on 2026-10-27. No code changes. Data backup taken. Private TEST copy created. |
 
 ## How to test
@@ -26,6 +27,15 @@ Created by `setup()`, ids stored in Script Properties (`DATA_ID`, `SUGGEST_ID`):
 3. Load the latest data backup into the TEST sheets (see `data-backup/README.md`).
 4. Deploy as a web app (domain access) and try it. Never point TEST at the live sheets.
 5. When happy, make the same small edit in the live script, publish, and tag the version in GitHub.
+
+## TEST copy (pink background)
+The private TEST script has one extra line that is **not** in `src/Index.html`, so live never gets it. In the TEST copy's `Index.html`, directly above `</style>`:
+
+```
+body, .searchbar { background: #FFC7E0 !important; }
+```
+
+Added 2026-12-12. If you refresh TEST from `src/`, paste this line back in. Never paste it into the live script.
 
 ## How to restore
 - **Code:** paste each file in `src/` back into the matching file in the Apps Script editor, then Deploy > Manage deployments > edit > new version.
